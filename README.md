@@ -63,6 +63,10 @@ Prediction graphs are also provided for visual comparison.
 - Dropout regularization
 - Transformer-based models
 
+# Presentation
+
+The presentation video exceeds GitHub's file size limit and is available here:
+
+https://www.youtube.com/watch?v=ijJorpOC6cI
 
 
-PRESENTATION LINK = https://www.youtube.com/watch?v=ijJorpOC6cI
